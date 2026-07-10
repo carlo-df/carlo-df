@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="$ principles">
+  <style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}</style>
+  <rect width="1200" height="64" rx="8" fill="#161B22"/><rect x="0.5" y="0.5" width="1199" height="63" rx="7.5" fill="none" stroke="#30363D"/>
+  <text x="24" y="40" fill="#39FF88" font-size="18" font-weight="700">$</text><text x="47" y="40" fill="#58A6FF" font-size="18" font-weight="600">principles</text>
+  <path d="M178 32H820" stroke="#30363D"/>
+  <g fill="#8B949E" font-size="9" opacity="0.2"><text x="846" y="25">design &gt; implementation</text><text x="1028" y="45">complexity.earned</text></g>
+  <path d="M1170 20L1182 32 1170 44" fill="none" stroke="#39FF88" opacity="0.45"/>
+</svg>

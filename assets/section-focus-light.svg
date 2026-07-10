@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="$ focus">
+  <style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}</style>
+  <rect width="1200" height="64" rx="8" fill="#F6F8FA"/><rect x="0.5" y="0.5" width="1199" height="63" rx="7.5" fill="none" stroke="#D0D7DE"/>
+  <text x="24" y="40" fill="#1A7F37" font-size="18" font-weight="700">$</text><text x="47" y="40" fill="#0969DA" font-size="18" font-weight="600">focus</text>
+  <path d="M122 32H820" stroke="#D0D7DE"/>
+  <g fill="#57606A" font-size="9" opacity="0.2"><text x="846" y="25">system.next();</text><text x="1010" y="45">constraints.real</text></g>
+  <rect x="1168" y="21" width="13" height="13" fill="none" stroke="#0969DA" opacity="0.5"/><circle cx="1174.5" cy="27.5" r="2" fill="#1A7F37"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="$ git status">
+  <style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}</style>
+  <rect width="1200" height="64" rx="8" fill="#161B22"/><rect x="0.5" y="0.5" width="1199" height="63" rx="7.5" fill="none" stroke="#30363D"/>
+  <text x="24" y="40" fill="#39FF88" font-size="18" font-weight="700">$</text><text x="47" y="40" fill="#58A6FF" font-size="18" font-weight="600">git status</text>
+  <path d="M178 32H820" stroke="#30363D"/>
+  <g fill="#8B949E" font-size="9" opacity="0.2"><text x="846" y="25">workingTree.clean</text><text x="1025" y="45">branch.main</text></g>
+  <path d="M1168 32L1173 37 1183 25" fill="none" stroke="#39FF88" stroke-width="1.5" opacity="0.55"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="$ about">
+  <style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}</style>
+  <rect width="1200" height="64" rx="8" fill="#161B22"/>
+  <rect x="0.5" y="0.5" width="1199" height="63" rx="7.5" fill="none" stroke="#30363D"/>
+  <text x="24" y="40" fill="#39FF88" font-size="18" font-weight="700">$</text>
+  <text x="47" y="40" fill="#58A6FF" font-size="18" font-weight="600">about</text>
+  <path d="M122 32H820" stroke="#30363D"/>
+  <g fill="#8B949E" font-size="9" opacity="0.2"><text x="846" y="25">const self = observe();</text><text x="1005" y="45">human.context</text></g>
+  <circle cx="1168" cy="24" r="3" fill="#39FF88" opacity="0.55"/><circle cx="1180" cy="40" r="2" fill="#58A6FF" opacity="0.5"/>
+</svg>
