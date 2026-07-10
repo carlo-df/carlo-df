@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="$ working with">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="36" viewBox="0 0 1200 36" role="img" aria-label="$ working with">
   <style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}</style>
-  <rect width="1200" height="64" rx="8" fill="#161B22"/><rect x="0.5" y="0.5" width="1199" height="63" rx="7.5" fill="none" stroke="#30363D"/>
-  <text x="24" y="40" fill="#39FF88" font-size="18" font-weight="700">$</text><text x="47" y="40" fill="#58A6FF" font-size="18" font-weight="600">working with</text>
-  <path d="M218 32H790" stroke="#30363D"/>
-  <g fill="#8B949E" font-size="9" opacity="0.2"><text x="816" y="25">[tools].compose()</text><text x="1005" y="45">git.track(change)</text></g>
-  <path d="M1166 23H1172V29H1178V35H1184" fill="none" stroke="#39FF88" opacity="0.5"/>
+  <rect width="1200" height="36" rx="5" fill="#0D1117"/><rect x="0.5" y="0.5" width="1199" height="35" rx="4.5" fill="none" stroke="#30363D" opacity="0.7"/>
+  <text x="16" y="24" fill="#39FF88" font-size="14" font-weight="700">$</text><text x="35" y="24" fill="#58A6FF" font-size="14" font-weight="600">working with</text>
+  <path d="M160 18H900" stroke="#30363D"/>
+  <text x="925" y="21" fill="#8B949E" font-size="7" opacity="0.12">[tools].compose()</text>
+  <path d="M1172 12H1177V17H1182V22H1187" fill="none" stroke="#39FF88" opacity="0.35"/>
 </svg>

@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="$ git status">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="36" viewBox="0 0 1200 36" role="img" aria-label="$ git status">
   <style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}</style>
-  <rect width="1200" height="64" rx="8" fill="#F6F8FA"/><rect x="0.5" y="0.5" width="1199" height="63" rx="7.5" fill="none" stroke="#D0D7DE"/>
-  <text x="24" y="40" fill="#1A7F37" font-size="18" font-weight="700">$</text><text x="47" y="40" fill="#0969DA" font-size="18" font-weight="600">git status</text>
-  <path d="M178 32H820" stroke="#D0D7DE"/>
-  <g fill="#57606A" font-size="9" opacity="0.2"><text x="846" y="25">workingTree.clean</text><text x="1025" y="45">branch.main</text></g>
-  <path d="M1168 32L1173 37 1183 25" fill="none" stroke="#1A7F37" stroke-width="1.5" opacity="0.55"/>
+  <rect width="1200" height="36" rx="5" fill="#FFFFFF"/><rect x="0.5" y="0.5" width="1199" height="35" rx="4.5" fill="none" stroke="#D0D7DE" opacity="0.75"/>
+  <text x="16" y="24" fill="#1A7F37" font-size="14" font-weight="700">$</text><text x="35" y="24" fill="#0969DA" font-size="14" font-weight="600">git status</text>
+  <path d="M126 18H900" stroke="#D0D7DE"/>
+  <text x="925" y="21" fill="#57606A" font-size="7" opacity="0.12">workingTree.clean</text>
+  <path d="M1174 18L1178 22 1186 13" fill="none" stroke="#1A7F37" stroke-width="1.2" opacity="0.4"/>
 </svg>

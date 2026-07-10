@@ -3,7 +3,7 @@
   <desc id="desc">Developer focused on systems and automation. Thinking in systems; AI is a tool; engineering is the job.</desc>
   <defs>
     <filter id="softCode" x="-10%" y="-10%" width="120%" height="120%">
-      <feGaussianBlur stdDeviation="0.65"/>
+      <feGaussianBlur stdDeviation="0.85"/>
     </filter>
     <style>
       text { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
@@ -23,7 +23,7 @@
   <path d="M120 24V336M1080 24V336" stroke="#30363D" stroke-dasharray="2 12" opacity="0.3"/>
 
   <!-- Coherent code fragments stay peripheral and deliberately quiet. -->
-  <g filter="url(#softCode)" opacity="0.25">
+  <g filter="url(#softCode)" opacity="0.15">
     <text x="34" y="58" class="blue" font-size="11">const</text><text x="70" y="58" class="code">system = {</text>
     <text x="48" y="78" class="code">observe:</text><text x="108" y="78" class="green" font-size="11">true,</text>
     <text x="48" y="98" class="code">design:</text><text x="101" y="98" class="green" font-size="11">true,</text>
@@ -34,7 +34,7 @@
     <text x="48" y="216" class="blue" font-size="11">return</text><text x="92" y="216" class="code">automate();</text>
     <text x="34" y="236" class="code">}</text>
   </g>
-  <g filter="url(#softCode)" opacity="0.22">
+  <g filter="url(#softCode)" opacity="0.13">
     <text x="944" y="62" class="code">human.review();</text>
     <text x="944" y="86" class="blue" font-size="11">system.iterate();</text>
     <text x="944" y="126" class="blue" font-size="11">if</text><text x="962" y="126" class="code">(AI instanceof Tool) {</text>
@@ -45,35 +45,35 @@
   </g>
 
   <!-- Central identity -->
-  <text x="600" y="64" text-anchor="middle" class="green" font-size="17" font-weight="700">/&gt;</text>
-  <text x="600" y="108" text-anchor="middle" class="primary" font-size="43" font-weight="700">Carlo Di Federico</text>
-  <text x="600" y="139" text-anchor="middle" class="green" font-size="16" font-weight="600">Developer focused on systems and automation</text>
-  <text x="320" y="177" class="primary" font-size="15">Thinking in</text><text x="410" y="177" class="blue" font-size="15">systems</text><text x="468" y="177" class="primary" font-size="15">.</text>
-  <text x="500" y="177" class="muted" font-size="15">|</text><text x="534" y="177" class="green" font-size="15">AI</text><text x="558" y="177" class="primary" font-size="15">is a tool.</text>
-  <text x="660" y="177" class="muted" font-size="15">|</text><text x="694" y="177" class="blue" font-size="15">Engineering</text><text x="805" y="177" class="primary" font-size="15">is the job.</text>
+  <text x="600" y="43" text-anchor="middle" class="green" font-size="17" font-weight="700">/&gt;</text>
+  <text x="600" y="111" text-anchor="middle" class="primary" font-size="56" font-weight="700">Carlo Di Federico</text>
+  <text x="600" y="153" text-anchor="middle" class="green" font-size="20" font-weight="600">Developer focused on systems and automation</text>
+  <text x="250" y="196" class="primary" font-size="19">Thinking in</text><text x="384" y="196" class="blue" font-size="19">systems</text><text x="470" y="196" class="primary" font-size="19">.</text>
+  <text x="505" y="196" class="muted" font-size="19">|</text><text x="540" y="196" class="green" font-size="19">AI</text><text x="570" y="196" class="primary" font-size="19">is a tool.</text>
+  <text x="710" y="196" class="muted" font-size="19">|</text><text x="745" y="196" class="blue" font-size="19">Engineering</text><text x="880" y="196" class="primary" font-size="19">is the job.</text>
 
-  <path d="M210 204H990" stroke="#30363D"/>
+  <path d="M210 220H990" stroke="#30363D"/>
 
   <!-- Three compact capability modules -->
-  <g transform="translate(248 229)">
+  <g transform="translate(238 238)">
     <rect x="0" y="4" width="28" height="28" rx="3" fill="none" stroke="#58A6FF" stroke-width="1.5"/>
     <rect x="8" y="12" width="12" height="12" fill="none" stroke="#39FF88" stroke-width="1.5"/>
     <circle cx="14" cy="18" r="2.5" fill="#39FF88"/>
-    <text x="43" y="15" class="blue" font-size="12" font-weight="700" letter-spacing="1">SYSTEMS</text>
-    <text x="43" y="34" class="muted" font-size="11">Design before implementation.</text>
+    <text x="43" y="16" class="blue" font-size="14" font-weight="700" letter-spacing="1">SYSTEMS</text>
+    <text x="43" y="38" class="muted" font-size="12">Design before implementation.</text>
   </g>
-  <g transform="translate(510 229)">
+  <g transform="translate(500 238)">
     <circle cx="16" cy="18" r="13" fill="none" stroke="#39FF88" stroke-width="1.5"/>
     <circle cx="16" cy="18" r="4" fill="none" stroke="#58A6FF" stroke-width="1.5"/>
     <path d="M16 1V7M16 29V35M-1 18H5M27 18H33M4 6L8 10M24 26L28 30M28 6L24 10M8 26L4 30" fill="none" stroke="#39FF88" stroke-width="1.5"/>
-    <text x="46" y="15" class="green" font-size="12" font-weight="700" letter-spacing="1">AUTOMATION</text>
-    <text x="46" y="34" class="muted" font-size="11">Remove repetitive work.</text>
+    <text x="46" y="16" class="green" font-size="14" font-weight="700" letter-spacing="1">AUTOMATION</text>
+    <text x="46" y="38" class="muted" font-size="12">Remove repetitive work.</text>
   </g>
-  <g transform="translate(790 229)">
+  <g transform="translate(780 238)">
     <path d="M11 4H5V32H11M23 4H29V32H23" fill="none" stroke="#58A6FF" stroke-width="1.5"/>
     <path d="M14 18H20M17 15V21" fill="none" stroke="#39FF88" stroke-width="1.5"/>
-    <text x="45" y="15" class="blue" font-size="12" font-weight="700" letter-spacing="1">AI-ASSISTED</text>
-    <text x="45" y="34" class="muted" font-size="11">Human-directed development.</text>
+    <text x="45" y="16" class="blue" font-size="14" font-weight="700" letter-spacing="1">AI-ASSISTED</text>
+    <text x="45" y="38" class="muted" font-size="12">Human-directed development.</text>
   </g>
 
   <text x="1166" y="346" text-anchor="end" class="muted" font-size="9" letter-spacing="0.8">carlo-df / code canvas / human-directed</text>

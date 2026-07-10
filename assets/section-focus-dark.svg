@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="$ focus">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="36" viewBox="0 0 1200 36" role="img" aria-label="$ focus">
   <style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}</style>
-  <rect width="1200" height="64" rx="8" fill="#161B22"/><rect x="0.5" y="0.5" width="1199" height="63" rx="7.5" fill="none" stroke="#30363D"/>
-  <text x="24" y="40" fill="#39FF88" font-size="18" font-weight="700">$</text><text x="47" y="40" fill="#58A6FF" font-size="18" font-weight="600">focus</text>
-  <path d="M122 32H820" stroke="#30363D"/>
-  <g fill="#8B949E" font-size="9" opacity="0.2"><text x="846" y="25">system.next();</text><text x="1010" y="45">constraints.real</text></g>
-  <rect x="1168" y="21" width="13" height="13" fill="none" stroke="#58A6FF" opacity="0.5"/><circle cx="1174.5" cy="27.5" r="2" fill="#39FF88"/>
+  <rect width="1200" height="36" rx="5" fill="#0D1117"/><rect x="0.5" y="0.5" width="1199" height="35" rx="4.5" fill="none" stroke="#30363D" opacity="0.7"/>
+  <text x="16" y="24" fill="#39FF88" font-size="14" font-weight="700">$</text><text x="35" y="24" fill="#58A6FF" font-size="14" font-weight="600">focus</text>
+  <path d="M92 18H900" stroke="#30363D"/>
+  <text x="925" y="21" fill="#8B949E" font-size="7" opacity="0.12">system.next();</text>
+  <rect x="1174" y="12" width="11" height="11" fill="none" stroke="#58A6FF" opacity="0.35"/><circle cx="1179.5" cy="17.5" r="1.5" fill="#39FF88"/>
 </svg>
