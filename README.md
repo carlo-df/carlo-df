@@ -1,6 +1,6 @@
 # Carlo Di Federico
 
-**Software Engineer**
+**Developer focused on systems and automation**
 
 Thinking in systems.\
 AI is a tool.\
@@ -10,9 +10,9 @@ Engineering is the job.
 
 ## `$ about`
 
-I enjoy designing software more than writing code.
+I enjoy designing software before writing code.
 
-Architecture, automation and AI-assisted development are where I spend most of my time.
+I work on systems, automation and practical applications of AI in software development.
 
 I like solving problems before opening the editor.
 
@@ -29,17 +29,21 @@ Learn by building.
 
 ---
 
-## `$ currently`
+## `$ focus`
 
-→ AI-assisted development workflows\
 → Internal tools and automation\
+→ AI-assisted development workflows\
 → System design under real constraints
 
 ---
 
-## `$ stack`
+## `$ working with`
 
-TypeScript · JavaScript · Node.js · Vue · Express · SQLite · PostgreSQL · Git
+- HTML5 / CSS3 / JavaScript
+- TypeScript / Node.js / Express
+- WordPress / Drupal
+- SQLite / MySQL
+- Git
 
 ---
 
