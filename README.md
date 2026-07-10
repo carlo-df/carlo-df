@@ -1,5 +1,7 @@
 <picture>
-  <img src="./assets/signature.svg" alt="Think, design, build, iterate" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/signature-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/signature-light.svg">
+  <img src="./assets/signature-light.svg" alt="Think, design, build, iterate" width="100%">
 </picture>
 
 # Carlo Di Federico

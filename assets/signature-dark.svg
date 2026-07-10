@@ -2,9 +2,6 @@
   <title id="title">Think, design, build, iterate</title>
   <desc id="desc">A restrained process line with four colored nodes and a technical signature.</desc>
   <defs>
-    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
-      <path d="M20 0H0V20" fill="none" stroke="#30363d" stroke-width="1" opacity="0.16"/>
-    </pattern>
     <style>
       text { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
       .label { fill: #8b949e; font-size: 13px; }
@@ -14,7 +11,7 @@
 
   <rect width="1200" height="90" rx="10" fill="#0d1117"/>
   <rect x="0.75" y="0.75" width="1198.5" height="88.5" rx="9.25" fill="none" stroke="#30363d" stroke-width="1.5"/>
-  <rect x="1" y="1" width="1198" height="88" rx="9" fill="url(#grid)"/>
+  <path d="M40 1V89M80 1V89M120 1V89M160 1V89M200 1V89M240 1V89M280 1V89M320 1V89M360 1V89M400 1V89M440 1V89M480 1V89M520 1V89M560 1V89M600 1V89M640 1V89M680 1V89M720 1V89M760 1V89M800 1V89M840 1V89M880 1V89M920 1V89M960 1V89M1000 1V89M1040 1V89M1080 1V89M1120 1V89M1160 1V89M1 30H1199M1 60H1199" fill="none" stroke="#30363d" stroke-width="1" opacity="0.16"/>
 
   <!-- A quiet process trace: the unequal segments keep it from reading as a progress bar. -->
   <path d="M74 39H850" fill="none" stroke="#30363d" stroke-width="1.5"/>
