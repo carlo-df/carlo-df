@@ -1,9 +1,15 @@
+<picture>
+  <img src="./assets/signature.svg" alt="Think, design, build, iterate" width="100%">
+</picture>
+
 # Carlo Di Federico
 
-**Developer focused on systems and automation**
+*Developer focused on systems and automation*
 
-Thinking in systems.\
-AI is a tool.\
+Thinking in systems.
+
+AI is a tool.
+
 Engineering is the job.
 
 ---
@@ -20,12 +26,10 @@ I like solving problems before opening the editor.
 
 ## `$ principles`
 
-```text
-Design before implementation.
-Automate repetitive work.
-Keep complexity earned.
-Learn by building.
-```
+- Design before implementation.
+- Automate repetitive work.
+- Keep complexity earned.
+- Learn by building.
 
 ---
 
