@@ -38,18 +38,6 @@ I like solving problems before opening the editor.
 → System design under real constraints
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-working-with-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/section-working-with-light.svg">
-  <img src="./assets/section-working-with-light.svg" alt="$ working with" width="100%">
-</picture>
-
-- HTML5 / CSS3 / JavaScript
-- TypeScript / Node.js / Express
-- WordPress / Drupal
-- SQLite / MySQL
-- Git
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/section-git-status-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/section-git-status-light.svg">
   <img src="./assets/section-git-status-light.svg" alt="$ git status" width="100%">
